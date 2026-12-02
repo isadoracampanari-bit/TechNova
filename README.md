@@ -4,7 +4,7 @@ Website institucional da TechNova Solutions, empresa de tecnologia focada em clo
 
 ## 🔗 Links Oficiais
 
-- 🌐 [Acesse o site no GitHub Pages] (https://github.io](https://github.com/isadoracampanari-bit/TechNova/tree/main)
+- 🌐 [Acesse o site no GitHub Pages] (https://github.io](https://github.com/isadoracampanari-bit/TechNova/tree/main
 - 📐 [Wireframe do layout](./wireframe.png)
 
 ## ✅ Auditoria e Validação Oficial W3C (Clique para Verificar ao Vivo)
